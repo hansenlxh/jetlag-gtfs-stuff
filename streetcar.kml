@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="613175">
+        <Placemark id="613177">
+            <name>ATLSC_DOBBS PLAZA</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>1</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>DOBBS PLAZA</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>944</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613176">
+                <coordinates>-84.378785,33.755565,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613188">
+            <name>ATLSC_AUBURN AVE @ PIEDMONT AVE</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>2</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>AUBURN AVE @ PIEDMONT AVE</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613187">
+                <coordinates>-84.382019,33.755522,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613199">
+            <name>ATLSC_WOODRUFF PARK</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>3</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>WOODRUFF PARK</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613198">
+                <coordinates>-84.3882,33.756022,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613210">
+            <name>ATLSC_PEACHTREE CENTER STATION</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>4</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>PEACHTREE CENTER STATION</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613209">
+                <coordinates>-84.387532,33.758064,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613221">
+            <name>ATLSC_CARNEGIE WAY @ TED TURNER DR</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>5</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>CARNEGIE WAY @ TED TURNER DR</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613220">
+                <coordinates>-84.389572,33.759567,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613232">
+            <name>ATLSC_CENTENNIAL OLYMPIC PARK</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>0</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912666</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>6</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>CENTENNIAL OLYMPIC PARK</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>944</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613231">
+                <coordinates>-84.391975,33.759425,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613243">
+            <name>ATLSC_PARK PLACE</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>3</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>PARK PLACE</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613242">
+                <coordinates>-84.388211,33.755036,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613254">
+            <name>ATLSC_LUCKIE ST @ CONE ST</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>2</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>LUCKIE ST @ CONE ST</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613253">
+                <coordinates>-84.390306,33.758058,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613265">
+            <name>ATLSC_HURT PARK</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>4</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>HURT PARK</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613264">
+                <coordinates>-84.385283,33.754483,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613276">
+            <name>ATLSC_EDGEWOOD AVE @ HILLIARD ST</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>6</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>EDGEWOOD AVE @ HILLIARD ST</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613275">
+                <coordinates>-84.376378,33.754408,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613287">
+            <name>ATLSC_KING HISTORIC DISTRICT</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>7</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>KING HISTORIC DISTRICT</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613286">
+                <coordinates>-84.374961,33.755506,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613298">
+            <name>ATLSC_SWEET AUBURN MARKET</name>
+            <ExtendedData>
+                <Data name="route">
+                    <value>ATLSC</value>
+                </Data>
+                <Data name="direction">
+                    <value>1</value>
+                </Data>
+                <Data name="trip ID">
+                    <value>9912726</value>
+                </Data>
+                <Data name="stop Sequence">
+                    <value>5</value>
+                </Data>
+                <Data name="check Pick up">
+                    <value>0</value>
+                </Data>
+                <Data name="check Drop off">
+                    <value>0</value>
+                </Data>
+                <Data name="stop">
+                    <value>SWEET AUBURN MARKET</value>
+                </Data>
+                <Data name="trip Count Size">
+                    <value>472</value>
+                </Data>
+            </ExtendedData>
+            <Point id="613297">
+                <coordinates>-84.379845,33.754407,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>
